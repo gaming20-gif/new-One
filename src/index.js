@@ -3,6 +3,13 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+// index.js or App.js
+import posthog from 'posthog-js';
+
+// Replace with your actual API key and instance address (for self-hosted)
+posthog.init('phc_tzQ7vfDXudhxG4e2RHUKAeEPOmVHwLaN8Gxn0SQ5uEU', {
+  api_host: 'https://app.posthog.com', // or your self-hosted URL
+});
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(

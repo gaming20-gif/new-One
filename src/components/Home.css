@@ -1,0 +1,70 @@
+/* Hero Section */
+#hero {
+  background-image: url('img/home1.jpg'); /* make sure the path is correct */
+  height: 90vh;
+  width: 100%;
+  background-size: cover;
+  background-position: top 25% right 0;
+  padding: 0 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+#hero h4 {
+  padding-bottom: 15px;
+  font-weight: 500;
+}
+
+#hero h2 {
+  font-size: 36px;
+  margin: 0;
+}
+
+#hero h1 {
+  color: #088178;
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+#hero p {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#hero button {
+  background-image: url('img/button.png'); /* ensure this image exists */
+  background-color: transparent;
+  color: #088178;
+  border: none;
+  padding: 14px 80px 14px 65px;
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: contain;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  transition: transform 0.3s ease;
+}
+#hero button .link{
+    text-decoration: none;
+}
+#hero button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #hero {
+    padding: 0 20px;
+    align-items: center;
+    text-align: center;
+    background-position: center;
+  }
+
+  #hero button {
+    padding: 12px 60px 12px 50px;
+    font-size: 14px;
+  }
+}

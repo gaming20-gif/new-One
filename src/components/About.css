@@ -1,0 +1,138 @@
+#page-header {
+  margin-top: 80px; /* Pushes content below a fixed navbar (adjust height if needed) */
+}
+
+#page-header.about-header {
+  background-image: url('img/banner.png');
+   background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 80px 20px; /* Increased padding for more height */
+  min-height: 300px; /* Ensures a minimum visible height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-header h2 {
+  color: #cccaca;
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 10px;
+  /* text-transform: uppercase; */
+  letter-spacing: 2px;
+}
+
+.about-header p {
+  color: #b6b6b6;
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+  font-weight: 800;
+}
+
+/* About Head Section */
+#about-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  flex-wrap: wrap; /* Makes layout responsive */
+  gap: 20px;
+}
+
+#about-head img {
+  width: 45%;
+  height: auto;
+  border-radius: 8px;
+  min-width: 300px;
+}
+
+#about-head div {
+  padding-left: 40px;
+  max-width: 500px;
+}
+/* Feature Section Styles */
+#feature{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+#feature .fe-box {
+    width: 200px;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 20px 20px 34px rgba(0, 0, 0, 0.03);
+    border: 1px solid #cce7d0;
+    border-radius: 4px;
+    margin: 15px 0;
+    
+}
+
+#feature .fe-box img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#feature .fe-box:hover {
+    box-shadow: 10px 10px 54px rgba(70, 62, 221, 0.1);
+}
+#feature .fe-box h6 {
+    display: inline-block;
+    padding: 9px 8px 6px 8px;
+    line-height: 1;
+    border-radius: 4px;
+    color: #088178;
+    background-color: #fddde4;
+}
+
+#feature .fe-box:nth-child(4) h6 {
+    background-color: #cdd4f8;
+}
+
+#feature .fe-box:nth-child(5) h6 {
+    background-color: #f6dbf6;
+}
+
+#feature .fe-box:nth-child(6) h6 {
+    background-color: #fff2e5;
+}
+
+@media (max-width: 992px) {
+  .fe-box {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .fe-box {
+    flex: 1 1 100%;
+  }
+
+  #feature {
+    padding: 40px 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  #about-head {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #about-head img {
+    width: 80%;
+  }
+
+  .about-content {
+    padding: 0;
+  }
+}
+@media (max-width: 500px){
+  .who{
+    margin-right: 25px;
+  }
+}

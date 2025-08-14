@@ -1,0 +1,83 @@
+.shop1{
+    margin-top: 30px;
+}
+.heading1{
+    text-align: center;
+    margin-top:10px;    
+    color: rgb(41, 41, 41);
+    font-weight: 800;
+}
+.para1{
+    text-align: center;
+    margin-top:10px;    
+    color: rgb(80, 80, 80);
+    font-weight: 800;
+}
+
+
+.details {
+  border: 2px solid #ccc;
+  padding: 30px;
+  background: #bdbdbd;
+  text-align: center;
+  border-radius: 10px;
+  max-width: 100vw;
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+
+.details h4 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.details p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  margin-top: 15px;
+  border: transparent;
+  background: transparent;
+}
+
+
+ .btn-link {
+  display: inline-block;
+  border-radius: 5px;
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid gray;
+  text-decoration: none;
+  text-align: center;
+  color: #292828;
+  
+  transition: background 0.3s ease;
+}
+
+.btn-link:hover {
+  font-weight: 500;
+  color: #000000;
+  background: #afafaf;
+} 
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .details {
+    padding: 20px;
+  }
+
+  .details h4 {
+    font-size: 1.25rem;
+  }
+
+  .details p {
+    font-size: 0.95rem;
+  }
+
+  .btn .btn-link{
+    width: 100%;
+  }
+}
